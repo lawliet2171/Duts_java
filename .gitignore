@@ -1,0 +1,8 @@
+target/
+nbproject/private/
+nb-configuration.xml
+*.class
+*.log
+.idea/
+.vscode/
+docs/temp/

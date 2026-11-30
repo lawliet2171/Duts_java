@@ -1,0 +1,10 @@
+:root { --uts-verde: #8dc63f; --uts-morado: #6a1b9a; }
+body { background: #f5f7f2; }
+.nav-uts { background: var(--uts-morado); }
+.btn-uts { background: var(--uts-verde); color: #fff; border: none; }
+.btn-uts:hover { background: #76a832; color: #fff; }
+.card-saldo { background: linear-gradient(135deg, var(--uts-morado), #8e44ad); color: #fff; }
+.auth-box { max-width: 440px; margin: 40px auto; }
+.titulo { color: var(--uts-morado); font-weight: 700; }
+.entrada { color: #198754; font-weight: 600; }
+.salida { color: #dc3545; font-weight: 600; }
